@@ -83,17 +83,10 @@ Fuera del desarrollo, disfruto explorar todo lo relacionado con la tecnología, 
 
 ---
 
-##  Gráfico de Actividad
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Davila00007&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
-
----
 
 
 ## Contacto
-<p align="center"> <a href="https://www.instagram.com/michaeldavila3407/"> <img src="https://skillicons.dev/icons?i=instagram" /></a> <a href="https://www.linkedin.com/in/micchael-davila-orozco/"> <img src="https://skillicons.dev/icons?i=linkedin" /> </a> <a href="mailto:davilamichaelnn@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail&theme=light" /> </a> </p>
+<p align="center"> <a href="https://www.instagram.com/michaeldavila3407/"> <img src="https://skillicons.dev/icons?i=instagram" /></a> <a href="https://www.linkedin.com/in/micchael-davila-orozco/"> <img src="https://skillicons.dev/icons?i=linkedin" /> </a> <a href="mailto:davilamichaelnn@gmail.com"> </a> </p>
 
 ---
 
