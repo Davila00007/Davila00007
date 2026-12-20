@@ -74,13 +74,6 @@ Fuera del desarrollo, disfruto explorar todo lo relacionado con la tecnología, 
 
 ---
 
-## Estadísticas del Perfil
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Davila00007&show_icons=true&theme=tokyonight&hide_title=true" />
-</p>
-
----
 
 ##  Actividad en GitHub
 
